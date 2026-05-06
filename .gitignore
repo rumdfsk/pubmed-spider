@@ -1,0 +1,5 @@
+config.py
+pubmed_*.md
+__pycache__/
+*.pyc
+.DS_Store
